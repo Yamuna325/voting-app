@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Voting Results</title>
+</head>
+<body>
+    <h2>Voting Results</h2>
+
+    <p>Option A Votes: <span th:text="${results.optionA}"></span></p>
+    <p>Option B Votes: <span th:text="${results.optionB}"></span></p>
+    <p>Option C Votes: <span th:text="${results.optionC}"></span></p>
+
+    <br>
+    <a href="/">Back to Home</a>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Voting App</title>
+</head>
+<body>
+
+<h1>Welcome to the Voting App</h1>
+<p>Cast your vote for your favorite option!</p>
+
+<form th:action="@{/vote}" method="post">
+    <label for="option">Choose an option:</label>
+    <select id="option" name="option">
+        <option value="Option A">Option A</option>
+        <option value="Option B">Option B</option>
+        <option value="Option C">Option C</option>
+    </select>
+    <button type="submit">Vote</button>
+</form>
+
+</body>
+</html>
